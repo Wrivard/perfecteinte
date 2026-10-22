@@ -14,13 +14,14 @@
     "test:contact": "pnpm --filter @workspace/scripts exec tsx --test ../tests/contact.test.ts",
     "test:vercel-package": "node --no-experimental-detect-module --test tests/vercel-package.test.mjs",
     "test:consent": "node --test tests/consent.test.mjs",
+    "test:dependency-security": "node --test tests/dependency-security.test.mjs",
     "typecheck": "pnpm run typecheck:libs && pnpm -r --filter \"./artifacts/**\" --filter \"./scripts\" --if-present run typecheck && pnpm run typecheck:vercel"
   },
   "private": true,
   "devDependencies": {
     "@vercel/node": "^5.7.15",
     "prettier": "^3.8.1",
-    "sharp": "^0.34.5",
+    "sharp": "^0.35.5",
     "typescript": "~5.9.2"
   },
   "dependencies": {

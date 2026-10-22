@@ -7,3 +7,4 @@
 - [Builder Node Vercel](vercel-node-builder.md) — un ancien builder épinglé peut refuser une version Node pourtant supportée par Vercel.
 - [TypeScript Vercel](vercel-typescript.md) — vérifier le handler packagé : les options héritées et les exports visant des sources .ts peuvent casser le déploiement.
 - [Versions déployées Vercel](vercel-deployment-versions.md) — une URL de déploiement avec hash ne suit pas les nouveaux commits; vérifier la version testée avant de modifier le code.
+- [Dépendances sans correctif](dependency-no-patch.md) — ne pas supprimer l’alias de sécurité de braces sans vérifier le correctif amont et les tests de profondeur.
