@@ -37,11 +37,20 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="pt-6 md:pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-xs md:text-sm text-gray-400 text-center md:text-left">
+        <div className="pt-6 md:pt-8 border-t border-white/10 grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center justify-items-center md:justify-items-stretch gap-4">
+          <p className="text-xs md:text-sm text-gray-400 text-center md:text-left md:justify-self-start">
             &copy; {new Date().getFullYear()} Perfecteinte. Tous droits réservés
           </p>
-          <div className="text-xs md:text-sm text-gray-400">
+          <a
+            href="https://kua.quebec"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-w-0 items-center justify-center gap-1.5 text-[11px] leading-5 text-gray-400 transition-colors hover:text-gray-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+          >
+            <span>Fait localement par</span>
+            <img src="/kua-logo.png" alt="KUA" className="h-4 w-auto max-w-full object-contain" />
+          </a>
+          <div className="text-xs md:text-sm text-gray-400 text-center md:text-right md:justify-self-end">
             <Link href="/politique-de-confidentialite" className="hover:text-accent transition-colors">Politique de confidentialité</Link>
           </div>
         </div>
